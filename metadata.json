@@ -1,0 +1,6 @@
+{
+  "name": "Kính Tiềm Vọng — Mô phỏng Vật lí 7",
+  "description": "Ứng dụng web tương tác mô phỏng cấu tạo, đường truyền tia sáng theo định luật phản xạ ánh sáng, sơ đồ quang học, hướng dẫn tự làm mô hình và trắc nghiệm Kính tiềm vọng (Vật lí 7 / KHTN 7).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
